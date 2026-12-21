@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /go/
+Disallow: /api/
+
+
+Sitemap: https://brucewayne1438.github.io/sitemap.xml
